@@ -5,13 +5,13 @@ export const site = {
   tagline: "Your car, safe in expert hands.",
   description:
     "Carsafi offers car washing, servicing, repairs and diagnostics. Book online in a minute and we will confirm on WhatsApp.",
-  city: "Mombasa, Kenya", // ✏️ change to your real service location
+  city: "Nairobi-Kenya", // ✏️ change to your real service location
   // WhatsApp number in international format, digits only (no + or spaces).
   // ✏️ Replace with the real business number before going live.
-  whatsapp: "254700000000",
-  phoneDisplay: "+254 700 000 000", // ✏️ shown on the page
-  email: "hello@example.com", // ✏️ replace
-  hours: "Mon–Sat: 7:30 AM – 6:00 PM",
+  whatsapp: "254768656248",
+  phoneDisplay: "+254 768656248", // ✏️ shown on the page
+  email: "jackbillyy597@gmail.com", // ✏️ replace
+  hours: "Sunday–Friday: 7:30 AM – 6:00 PM",
 };
 
 export type Service = {
