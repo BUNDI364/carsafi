@@ -7,7 +7,7 @@
 
 A fast, mobile-first website for a car services business: **car wash, servicing, repairs, diagnostics, tyres and body work**. Customers pick a service and the booking opens in **WhatsApp**, ready to send.
 
-**Live site:** _add your deployed link here_
+
 
 ## ✨ Features
 - Responsive, mobile-first design with automatic light and dark mode
