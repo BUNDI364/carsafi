@@ -15,7 +15,7 @@ A fast, mobile-first website for a car services business: **car wash, servicing,
 - Booking form with validation that sends a pre-filled WhatsApp message
 - Accessible markup (labels, focus styles, reduced-motion support)
 - SEO metadata and social preview tags.
-- Static export: no server needed, hosts free anywhere
+- Static export: no server needed, hosts free anywhere.
 
 ## 🧰 Tech stack
 Next.js 14 (App Router) · React 18 · TypeScript · plain CSS · GitHub Actions CI
